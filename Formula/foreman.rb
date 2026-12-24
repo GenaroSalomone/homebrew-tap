@@ -1,8 +1,8 @@
 class Foreman < Formula
   desc "Run coding agents as one planner and many isolated executors on herdr"
   homepage "https://github.com/GenaroSalomone/foreman"
-  url "https://github.com/GenaroSalomone/foreman/archive/refs/tags/v2.2.0.tar.gz"
-  sha256 "d6afa2ba4b8dac30af7244fc206b153f9cccfc7dc93ab5a102313574a9d0e4ce"
+  url "https://github.com/GenaroSalomone/foreman/archive/refs/tags/v2.3.0.tar.gz"
+  sha256 "d699a84d1faaaa966fafc5f9772545df6369fc74d5c0a4f7c0c8ee2946cbc957"
   license "MIT"
 
   depends_on "herdr"
@@ -13,28 +13,28 @@ class Foreman < Formula
   on_macos do
     on_arm do
       resource "hw-core" do
-        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.2.0/hw-core-darwin-arm64.tar.gz"
-        sha256 "78b0d31a95adb86ca1c3e47a1e128a1aadb3f3727c01e32d87acbadb5da958a6"
+        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.3.0/hw-core-darwin-arm64.tar.gz"
+        sha256 "abb571b497bd830c061fb0fbe9cc793f668d2725b6a4a6cf38016078771b0446"
       end
     end
     on_intel do
       resource "hw-core" do
-        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.2.0/hw-core-darwin-amd64.tar.gz"
-        sha256 "94da5f9eba4682817a7fdf13c9773080273c47996c62bac99baf901b23966138"
+        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.3.0/hw-core-darwin-amd64.tar.gz"
+        sha256 "727d83169d100489ce4d68aae73db0a85ac891b3378ebc95dfc6673af9296bee"
       end
     end
   end
   on_linux do
     on_arm do
       resource "hw-core" do
-        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.2.0/hw-core-linux-arm64.tar.gz"
-        sha256 "8d6b42cd3da8e625ffe841a47e24f59d2de7932feaf3f2d7166ca145eb6b80e0"
+        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.3.0/hw-core-linux-arm64.tar.gz"
+        sha256 "eb577dec044b802b1cb25d0dafaa81f66af4ba498c376ef5995294e43567fcbd"
       end
     end
     on_intel do
       resource "hw-core" do
-        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.2.0/hw-core-linux-amd64.tar.gz"
-        sha256 "9b0a3e37c45e400e281f87368f30f70b77dae79f4a897618fc6c5845cae06bc4"
+        url "https://github.com/GenaroSalomone/foreman/releases/download/v2.3.0/hw-core-linux-amd64.tar.gz"
+        sha256 "c36b58e3d8d0154ae12c5b5e956c966c5dc286b0a03da04bb4c402b958ed4fe8"
       end
     end
   end
